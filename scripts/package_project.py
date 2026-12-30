@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def main():
     files = [ROOT / name for name in (
-        'app.py', 'README.md', 'BEGINNER_GUIDE.md', 'requirements.txt', 'packages.txt',
+        'app.py', 'README.md', 'BEGINNER_GUIDE.md', 'requirements.txt', 'packages.txt', 'pytest.ini',
         '.env.example', '.gitignore', '.streamlit/config.toml', 'data/.gitkeep',
     )]
     for folder in ('modules', 'pages', 'utils', 'tests', 'scripts'):
